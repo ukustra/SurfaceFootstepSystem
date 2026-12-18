@@ -39,7 +39,8 @@ public class SurfaceFootstepSystem : ModuleRules
 				"SlateCore",
                 "Niagara",
                 "GameplayTags",
-                "PhysicsCore"
+                "PhysicsCore",
+                "CascadeRuntime"
             }
 			);
 		

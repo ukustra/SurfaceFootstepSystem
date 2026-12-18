@@ -8,9 +8,9 @@
 	"CreatedBy": "Urszula Kustra",
 	"CreatedByURL": "http://ukustra.com",
 	"DocsURL": "https://www.dropbox.com/s/o9r59lta0mxahph/SFS_Docs.pdf",
-	"MarketplaceURL": "com.epicgames.launcher://ue/marketplace/content/d605a2cceb8546b39accf458c022b0df",
+	"FabURL": "com.epicgames.launcher://ue/Fab/product/60d9ebe3-c865-498a-b6ef-7b89db489f04",
 	"SupportURL": "",
-	"EngineVersion": "5.8.0",
+	"EngineVersion": "5.9.0",
 	"CanContainContent": true,
 	"Installed": true,
 	"Modules": [
